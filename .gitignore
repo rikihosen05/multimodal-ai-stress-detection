@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime logs
+logs/
+*.log
+
+# Temporary folders and backups
+temp-check/
+backup_*/
+backups/
+*.bak
+*.bak-*
+*.bak.*
+*_before_github_backup
+*_backup_*.py
+
+# Generated project listings
+complete_project_tree.txt
+project_files.txt
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+temp-check/
